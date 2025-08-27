@@ -1,4 +1,4 @@
-# drtomarswellness-site
+https://drtomarswellness.com/
 Official repository for Dr. Tomar’s Wellness website – sharing natural electropathy-based remedies, holistic health blogs, and brand information.
 # Dr. Tomar’s Wellness 🌿 — Website  
 
